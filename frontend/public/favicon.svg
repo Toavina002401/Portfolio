@@ -1,0 +1,15 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rectangle avec coins arrondis (boîte) -->
+  <rect width="500" height="500" rx="100" ry="100" fill="#1c1c1c"/>
+  
+  <!-- B majuscule simplifié et centré -->
+  <path d="M 180 150 L 320 150 Q 350 150 350 180 L 350 200 Q 350 230 320 230 L 240 230 L 240 270 L 320 270 Q 350 270 350 300 L 350 320 Q 350 350 320 350 L 180 350 Z" 
+        fill="white"/>
+  
+  <!-- Trou intérieur du B -->
+  <path d="M 220 180 L 300 180 Q 310 180 310 190 L 310 210 Q 310 220 300 220 L 220 220 Z" 
+        fill="#1c1c1c"/>
+  
+  <path d="M 220 280 L 300 280 Q 310 280 310 290 L 310 310 Q 310 320 300 320 L 220 320 Z" 
+        fill="#1c1c1c"/>
+</svg>
