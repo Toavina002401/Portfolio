@@ -1,9 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
 
 const stats = [
-  { number: "3+", label: "Années d'expérience" },
-  { number: "20+", label: "Projets réalisés" },
-  { number: "100%", label: "Clients satisfaits" },
+  { number: "+4", label: "Année de formation en développement web" },
+  { number: "+20", label: "Projets réalisés : personnels, scolaires et stage" },
+  { number: "100%", label: "Motivation et engagement" },
 ];
 
 const AboutSection = () => {

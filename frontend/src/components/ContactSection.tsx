@@ -9,26 +9,26 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "contact@mohamedbenali.dev",
-    href: "mailto:contact@mohamedbenali.dev",
+    value: "toavinawukeys@gmail.com",
+    href: "mailto:toavinawukeys@gmail.com?subject=Contact%20Portfolio&body=Bonjour%20Belouh%20Andrianina,",
   },
   {
     icon: Phone,
     label: "Téléphone",
-    value: "+33 6 12 34 56 78",
-    href: "tel:+33612345678",
+    value: "+261 34 42 075 00",
+    href: "tel:+261344207500",
   },
   {
     icon: MapPin,
     label: "Localisation",
-    value: "Paris, France",
+    value: "Antananarivo, Madagascar",
     href: null,
   },
 ];
 
 const socialLinks = [
-  { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com" },
-  { icon: Github, label: "GitHub", href: "https://github.com" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/belouh-andrianina-351064375/" },
+  { icon: Github, label: "GitHub", href: "https://github.com/Toavina002401" },
 ];
 
 const ContactSection = () => {

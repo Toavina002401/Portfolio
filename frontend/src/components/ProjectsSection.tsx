@@ -1,45 +1,47 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import cemprojet from "@/assets/images/cemprojet.jpg"
+import javamvc from "@/assets/images/mvc.png"
 
 const projects = [
   {
     number: "01",
-    title: "Plateforme E-Commerce",
-    description: "Solution e-commerce complète avec gestion des produits, panier intelligent et paiement sécurisé via Stripe.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-    technologies: ["React", "Node.js", "MongoDB", "Stripe"],
-    year: "2024",
-    github: "#",
+    title: "Gestion d’un compte épargne individuelle de précaution",
+    description: "Application développée à la Caisse d’Épargne de Madagascar (CEM) pour la gestion des comptes d’épargne, des opérations et des paramètres, avec prise en charge du mode hors connexion.",
+    image: cemprojet,
+    technologies: ["React", "TypeScript","Tailwind CSS", "Oracle Database", "ASP.NET Core","REST APIs"],
+    year: "2025",
+    github: "https://github.com/Toavina002401/Projet-CEM/tree/dev",
     demo: "#",
   },
   {
     number: "02",
-    title: "Application de Gestion",
-    description: "Outil de gestion de projet avec tableaux Kanban, collaboration en temps réel et suivi des performances.",
-    image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&h=600&fit=crop",
-    technologies: ["Vue.js", "Laravel", "MySQL", "WebSocket"],
-    year: "2024",
-    github: "#",
+    title: "Application de gestion avec intégration ERP",
+    description: "Développement d’une application communiquant avec ERPNext pour accéder aux données, automatiser certaines opérations et améliorer la gestion.",    
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
+    technologies: ["Python","ERPNext", "Symfony", "REST APIs","HTML5 / CSS3","Bootstrap"],
+    year: "2025",
+    github: "https://github.com/Toavina002401/Evaluation1/tree/Dev",
     demo: "#",
   },
   {
     number: "03",
-    title: "Dashboard Analytics",
-    description: "Interface d'analyse de données avec visualisations interactives et génération de rapports automatisés.",
+    title: "Solution backend & plateforme fintech",
+    description: "Projet full-stack intégrant un fournisseur d'identité sécurisé (API REST Symfony) et une plateforme web d'achat/vente de cryptomonnaies avec Spring Boot et front-end interactif.",    
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-    technologies: ["React", "TypeScript", "D3.js", "PostgreSQL"],
-    year: "2023",
-    github: "#",
+    technologies: ["React","TypeScript", "Symfony","Spring Boot", "Docker","Swagger","PostgreSQL","Firebase"],
+    year: "2025",
+    github: "https://github.com/Toavina002401/Projet-Cloud-S5",
     demo: "#",
   },
   {
     number: "04",
-    title: "API REST Blog",
-    description: "Backend complet pour système de blog avec authentification JWT, gestion des médias et documentation Swagger.",
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
-    technologies: ["Node.js", "Express", "PostgreSQL", "JWT"],
-    year: "2023",
-    github: "#",
+    title: "Mini-framework Java MVC",
+    description: "Développement d'un framework Java inspiré de Spring MVC, avec gestion des routes, controllers, injection de dépendances et traitement des requêtes HTTP.",
+    image: javamvc,
+    technologies: ["Java","Servlet","MVC"],
+    year: "2025",
+    github: "https://github.com/Toavina002401/ProjetSprint",
     demo: "#",
   },
 ];
@@ -58,10 +60,10 @@ const ProjectsSection = () => {
 
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-20">
             <h2 className="font-display text-4xl md:text-5xl font-medium leading-tight max-w-xl">
-              Quelques <span className="italic text-primary">réalisations</span> récentes
+            Quelques <span className="italic text-primary">réalisations récentes</span>
             </h2>
             <Button variant="heroOutline" size="lg" asChild>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/Toavina002401?tab=repositories" target="_blank" rel="noopener noreferrer">
                 <Github className="h-4 w-4" />
                 Voir tout sur GitHub
               </a>
@@ -128,6 +130,7 @@ const ProjectsSection = () => {
                     <a 
                       href={project.github}
                       className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
+                      target="_blank"
                     >
                       <Github className="h-4 w-4" />
                       Code source

@@ -48,7 +48,7 @@ const HeroSection = () => {
             className="text-lg md:text-xl text-muted-foreground max-w-xl mb-12 leading-relaxed animate-fade-up"
             style={{ animationDelay: "0.2s" }}
           >
-            Développeur Full-Stack passionné, je transforme vos idées en applications 
+            Développeur Web Full-Stack Junior, je transforme vos idées en applications 
             web élégantes et performantes.
           </p>
 
