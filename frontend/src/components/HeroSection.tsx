@@ -1,5 +1,7 @@
 import { ArrowRight, ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+import HeroIllustration from "@/assets/images/undraw_dev-productivity_5wps.svg"; // tu peux mettre une image ou SVG animée
 
 const HeroSection = () => {
   return (
@@ -20,42 +22,64 @@ const HeroSection = () => {
         }}
       />
 
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="max-w-4xl mx-auto">
+      <div className="container mx-auto px-6 relative z-10 flex flex-col-reverse md:flex-row-reverse items-center gap-5">
+        <motion.div 
+          className="w-full md:w-1/2 flex justify-center"
+          initial={{ x: 100, opacity: 0 }}
+          animate={{ x: 0, opacity: 1 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+        >
+          <img 
+            src={HeroIllustration} 
+            alt="Développement Web" 
+            className="w-80 md:w-full max-w-md animate-float"
+          />
+        </motion.div>
+
+        <div className="w-full md:w-1/2 max-w-4xl mx-auto">
           {/* Intro Tag */}
-          <div 
-            className="inline-flex items-center gap-3 mb-8 animate-fade-up"
+          <motion.div 
+            className="inline-flex items-center gap-3 mb-8"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.1 }}
           >
             <span className="w-12 h-[1px] bg-primary" />
             <span className="text-sm text-muted-foreground tracking-widest uppercase">
               Développeur Freelance
             </span>
-          </div>
+          </motion.div>
 
           {/* Main Heading */}
-          <h1 
-            className="font-display text-5xl md:text-7xl lg:text-8xl font-medium leading-[1.1] mb-8 animate-fade-up"
-            style={{ animationDelay: "0.1s" }}
+          <motion.h1 
+            className="font-display text-5xl md:text-7xl lg:text-8xl font-medium leading-[1.1] mb-8"
+            initial={{ y: 30, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.2 }}
           >
             Je crée des{" "}
             <span className="italic text-primary">expériences</span>
             <br />
             web modernes
-          </h1>
+          </motion.h1>
 
           {/* Description */}
-          <p 
-            className="text-lg md:text-xl text-muted-foreground max-w-xl mb-12 leading-relaxed animate-fade-up"
-            style={{ animationDelay: "0.2s" }}
+          <motion.p 
+            className="text-lg md:text-xl text-muted-foreground max-w-xl mb-12 leading-relaxed"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.3 }}
           >
             Développeur Web Full-Stack Junior, je transforme vos idées en applications 
             web élégantes et performantes.
-          </p>
+          </motion.p>
 
           {/* CTA Buttons */}
-          <div 
-            className="flex flex-col sm:flex-row gap-4 animate-fade-up"
-            style={{ animationDelay: "0.3s" }}
+          <motion.div 
+            className="flex flex-col sm:flex-row gap-4"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.4 }}
           >
             <Button variant="hero" size="xl" asChild>
               <a href="#projets">
@@ -68,7 +92,7 @@ const HeroSection = () => {
                 Me contacter
               </a>
             </Button>
-          </div>
+          </motion.div>
         </div>
       </div>
 

@@ -120,13 +120,15 @@ const ProjectsSection = () => {
 
                   {/* Links */}
                   <div className="flex gap-4">
-                    <a 
-                      href={project.demo}
-                      className="inline-flex items-center gap-2 text-foreground font-medium hover:text-primary transition-colors group"
-                    >
-                      Voir le projet
-                      <ArrowUpRight className="h-4 w-4 group-hover:rotate-45 transition-transform" />
-                    </a>
+                  <a
+                    href={project.demo}
+                    onClick={(e) => e.preventDefault()} // Empêche le clic
+                    className="inline-flex items-center gap-2 text-muted-foreground font-medium cursor-not-allowed transition-colors group"
+                  >
+                    Voir le projet
+                    <ArrowUpRight className="h-4 w-4 text-muted-foreground group-hover:text-muted-foreground transition-transform rotate-0" />
+                  </a>
+
                     <a 
                       href={project.github}
                       className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
