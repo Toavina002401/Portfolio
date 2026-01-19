@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import HeroIllustration from "@/assets/images/undraw_dev-productivity_5wps.svg"; // tu peux mettre une image ou SVG animée
 
 const HeroSection = () => {
+  const isMobile = window.innerWidth < 768;
+
   return (
     <section
       id="accueil"
@@ -22,15 +24,18 @@ const HeroSection = () => {
         }}
       />
 
-      <div className="container mx-auto px-6 relative z-10 flex flex-col-reverse md:flex-row-reverse items-center gap-5">
+      <div className="container mx-auto px-6 relative z-10 flex flex-col-reverse md:flex-row-reverse items-center gap-3">
         <motion.div 
           className="w-full md:w-1/2 flex justify-center"
-          initial={{ x: 100, opacity: 0 }}
+          initial={isMobile ? false : { x: 100, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 1, ease: "easeOut" }}
         >
           <img 
             src={HeroIllustration} 
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
             alt="Développement Web" 
             className="w-80 md:w-full max-w-md animate-float"
           />
@@ -40,7 +45,7 @@ const HeroSection = () => {
           {/* Intro Tag */}
           <motion.div 
             className="inline-flex items-center gap-3 mb-8"
-            initial={{ y: 20, opacity: 0 }}
+            initial={isMobile ? false :{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.1 }}
           >
@@ -53,7 +58,7 @@ const HeroSection = () => {
           {/* Main Heading */}
           <motion.h1 
             className="font-display text-5xl md:text-7xl lg:text-8xl font-medium leading-[1.1] mb-8"
-            initial={{ y: 30, opacity: 0 }}
+            initial={isMobile ? false :{ y: 30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.2 }}
           >
@@ -66,7 +71,7 @@ const HeroSection = () => {
           {/* Description */}
           <motion.p 
             className="text-lg md:text-xl text-muted-foreground max-w-xl mb-12 leading-relaxed"
-            initial={{ y: 20, opacity: 0 }}
+            initial={isMobile ? false :{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
@@ -77,7 +82,7 @@ const HeroSection = () => {
           {/* CTA Buttons */}
           <motion.div 
             className="flex flex-col sm:flex-row gap-4"
-            initial={{ y: 20, opacity: 0 }}
+            initial={isMobile ? false :{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.4 }}
           >

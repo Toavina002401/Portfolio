@@ -1,14 +1,12 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import cemprojet from "@/assets/images/cemprojet.jpg"
-import javamvc from "@/assets/images/mvc.png"
 
 const projects = [
   {
     number: "01",
     title: "Gestion d’un compte épargne individuelle de précaution",
     description: "Application développée à la Caisse d’Épargne de Madagascar (CEM) pour la gestion des comptes d’épargne, des opérations et des paramètres, avec prise en charge du mode hors connexion.",
-    image: cemprojet,
+    image: "/cemprojet.jpg",
     technologies: ["React", "TypeScript","Tailwind CSS", "Oracle Database", "ASP.NET Core","REST APIs"],
     year: "2025",
     github: "https://github.com/Toavina002401/Projet-CEM/tree/dev",
@@ -18,7 +16,7 @@ const projects = [
     number: "02",
     title: "Application de gestion avec intégration ERP",
     description: "Développement d’une application communiquant avec ERPNext pour accéder aux données, automatiser certaines opérations et améliorer la gestion.",    
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
+    image: "/python.jpg",
     technologies: ["Python","ERPNext", "Symfony", "REST APIs","HTML5 / CSS3","Bootstrap"],
     year: "2025",
     github: "https://github.com/Toavina002401/Evaluation1/tree/Dev",
@@ -28,7 +26,7 @@ const projects = [
     number: "03",
     title: "Solution backend & plateforme fintech",
     description: "Projet full-stack intégrant un fournisseur d'identité sécurisé (API REST Symfony) et une plateforme web d'achat/vente de cryptomonnaies avec Spring Boot et front-end interactif.",    
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    image: "/tableaux.jpg",
     technologies: ["React","TypeScript", "Symfony","Spring Boot", "Docker","Swagger","PostgreSQL","Firebase"],
     year: "2025",
     github: "https://github.com/Toavina002401/Projet-Cloud-S5",
@@ -38,7 +36,7 @@ const projects = [
     number: "04",
     title: "Mini-framework Java MVC",
     description: "Développement d'un framework Java inspiré de Spring MVC, avec gestion des routes, controllers, injection de dépendances et traitement des requêtes HTTP.",
-    image: javamvc,
+    image: "/mvc.png",
     technologies: ["Java","Servlet","MVC"],
     year: "2025",
     github: "https://github.com/Toavina002401/ProjetSprint",
@@ -84,6 +82,8 @@ const ProjectsSection = () => {
                   <img
                     src={project.image}
                     alt={project.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/10 transition-colors duration-300" />
